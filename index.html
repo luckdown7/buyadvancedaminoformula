@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Discovery: How to Combat Age-Related Muscle Loss Naturally</title>
+    <!-- Google Fonts: Playfair Display for editorial authority & Inter for crisp legibility -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0f2a43',
+                            light: '#1b4368',
+                            mid: '#163a5c',
+                            dark: '#091b2c',
+                        },
+                        amberbrand: {
+                            DEFAULT: '#d97706',
+                            hover: '#b45309',
+                            light: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth animations for floating badge and button shine */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes barGrow {
+            from { width: 0%; }
+            to { width: var(--target-width); }
+        }
+        .bar-animate {
+            width: var(--target-width);
+        }
+        .bottle-shadow {
+            filter: drop-shadow(0 28px 32px rgba(15, 42, 67, 0.28));
+        }
+        .btn-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shine::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent);
+            transition: left 0.6s ease;
+        }
+        .btn-shine:hover::after {
+            left: 140%;
+        }
+    </style>
+</head>
+<body class="bg-[#f8fafc] text-[#1e293b] font-sans antialiased">
+
+    <!-- Top Advertorial Notice -->
+    <div class="bg-[#091b2c] text-white/80 text-center text-[11px] py-2 px-4 tracking-[0.14em] uppercase font-medium">
+        Advertorial &bull; Health &amp; Wellness Special Report
+    </div>
+
+    <!-- Sticky Header Navigation with Prominent Top CTA -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Brand Logo -->
+            <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+                <div class="w-9 h-9 rounded-lg bg-[#0f2a43] flex items-center justify-center text-[#f59e0b] font-serif font-bold text-xl shadow-sm">
+                    H
+                </div>
+                <div class="leading-tight">
+                    <div class="font-serif font-bold text-[#0f2a43] text-base sm:text-lg tracking-tight">Health Insights</div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-500">Editorial</span>
+                        <span class="hidden sm:inline-block bg-amber-100 text-[#b45309] text-[9px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Special Report</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Sticky Top Action Button -->
+            <div class="flex items-center gap-3">
+                <span class="hidden md:inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    In Stock &bull; USA
+                </span>
+                <a href="#YOUR_AFFILIATE_LINK"
+                   onclick="handleAffiliateClick(event)"
+                   class="btn-shine inline-flex items-center justify-center bg-[#d97706] hover:bg-[#b45309] text-white font-bold text-xs sm:text-sm px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg shadow-[0_6px_18px_rgba(217,119,6,0.35)] transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap">
+                    Check Availability &raquo;
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Above-the-Fold Split Hero Section -->
+        <section class="bg-gradient-to-b from-white via-[#f8fafc] to-[#f1f5f9] border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-16 lg:py-20">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    
+                    <!-- Left Column: Copy & Above-the-Fold CTA -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 bg-[#0f2a43]/5 border border-[#0f2a43]/15 text-[#0f2a43] text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full">
+                            <span class="text-[#d97706]">&#9733;</span> Healthy Aging &amp; Muscle Support &bull; 2026
+                        </div>
+
+                        <h1 class="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-extrabold text-[#0f2a43] leading-[1.15] tracking-tight">
+                            Why Eating More Protein Might Not Be Enough to Stop Muscle Loss After 40
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                            Researchers point to a precise ratio of <strong class="text-[#0f2a43]">8 essential amino acids</strong> that helps adults over 40 absorb and utilize protein far more efficiently—without extra calories, heavy digestion, or bloat.
+                        </p>
+
+                        <!-- 3 Quick Trust Checkmarks -->
+                        <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1 text-sm font-medium text-[#0f2a43]">
+                            <li class="flex items-center gap-2 bg-white px-3.5 py-2.5 rounded-lg border border-slate-200 shadow-sm">
+                                <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0">&#10003;</span>
+                                <span>99% Net Utilization</span>
+                            </li>
+                            <li class="flex items-center gap-2 bg-white px-3.5 py-2.5 rounded-lg border border-slate-200 shadow-sm">
+                                <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0">&#10003;</span>
+                                <span>Fast Absorption</span>
+                            </li>
+                            <li class="flex items-center gap-2 bg-white px-3.5 py-2.5 rounded-lg border border-slate-200 shadow-sm">
+                                <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0">&#10003;</span>
+                                <span>90-Day Guarantee</span>
+                            </li>
+                        </ul>
+
+                        <!-- Primary Hero CTA Group -->
+                        <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                            <a href="#YOUR_AFFILIATE_LINK"
+                               onclick="handleAffiliateClick(event)"
+                               class="btn-shine inline-flex items-center justify-center gap-2 bg-[#d97706] hover:bg-[#b45309] text-white font-extrabold text-base sm:text-lg px-8 py-4 rounded-xl shadow-[0_12px_28px_rgba(217,119,6,0.38)] transition-all duration-200 hover:-translate-y-0.5 text-center uppercase tracking-wide">
+                                Watch Official Presentation &raquo;
+                            </a>
+                            <a href="#science"
+                               class="inline-flex items-center justify-center text-[#0f2a43] hover:text-[#d97706] font-semibold text-sm px-4 py-3 transition-colors">
+                                Read the Full Report &darr;
+                            </a>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-500 pt-1">
+                            <span>By <strong class="text-slate-700">Health Insights Editorial</strong></span>
+                            <span>&bull;</span>
+                            <span>3 Min Read</span>
+                            <span>&bull;</span>
+                            <span class="flex items-center gap-1 text-amber-600 font-semibold">
+                                &#9733;&#9733;&#9733;&#9733;&#9733; <span class="text-slate-500 font-normal ml-0.5">4.9/5 Reader Rating</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Custom 3D-Styled Product Bottle Showcase -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-[380px] bg-gradient-to-br from-[#0f2a43] via-[#163a5c] to-[#0c2236] rounded-3xl p-6 sm:p-8 shadow-[0_24px_50px_rgba(15,42,67,0.22)] border border-white/10">
+                            
+                            <!-- Decorative Glow -->
+                            <div class="absolute -top-10 -right-10 w-44 h-44 bg-[#d97706]/25 rounded-full blur-3xl pointer-events-none"></div>
+                            <div class="absolute -bottom-10 -left-10 w-44 h-44 bg-sky-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                            <!-- Floating #1 Rated Badge -->
+                            <div class="animate-float relative z-20 inline-flex items-center gap-1.5 bg-gradient-to-r from-[#d97706] to-[#f59e0b] text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-lg mb-2">
+                                <span>&#127942;</span> #1 Rated Amino Formula &bull; 2026
+                            </div>
+
+                            <!-- Custom Photorealistic-Style 3D SVG Supplement Bottle -->
+                            <div class="relative z-10 flex justify-center py-2 bottle-shadow">
+                                <svg viewBox="0 0 260 360" class="w-[215px] sm:w-[240px] h-auto" role="img" aria-label="Advanced Amino Formula Supplement Bottle - 150 Tablets">
+                                    <defs>
+                                        <!-- Bottle Body Gradient (Pearl White Medical Grade) -->
+                                        <linearGradient id="bottleBody" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#e2e8f0"/>
+                                            <stop offset="18%" stop-color="#ffffff"/>
+                                            <stop offset="52%" stop-color="#f8fafc"/>
+                                            <stop offset="82%" stop-color="#e2e8f0"/>
+                                            <stop offset="100%" stop-color="#cbd5e1"/>
+                                        </linearGradient>
+                                        <!-- Cap Gradient (Deep Metallic Navy) -->
+                                        <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#091b2c"/>
+                                            <stop offset="28%" stop-color="#1b4368"/>
+                                            <stop offset="65%" stop-color="#0f2a43"/>
+                                            <stop offset="100%" stop-color="#07131f"/>
+                                        </linearGradient>
+                                        <!-- Gold Accent Gradient -->
+                                        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#b45309"/>
+                                            <stop offset="35%" stop-color="#f59e0b"/>
+                                            <stop offset="70%" stop-color="#fbbf24"/>
+                                            <stop offset="100%" stop-color="#b45309"/>
+                                        </linearGradient>
+                                        <!-- Label Navy Gradient -->
+                                        <linearGradient id="labelNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#0f2a43"/>
+                                            <stop offset="100%" stop-color="#0a1c2e"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Ground Contact Shadow -->
+                                    <ellipse cx="130" cy="342" rx="84" ry="12" fill="rgba(0,0,0,0.35)"/>
+
+                                    <!-- Bottle Neck -->
+                                    <rect x="78" y="64" width="104" height="22" rx="4" fill="#dbe2ea"/>
+                                    <rect x="78" y="64" width="104" height="8" fill="rgba(0,0,0,0.12)"/>
+
+                                    <!-- Bottle Cap (Ribbed Medical Cap) -->
+                                    <rect x="66" y="18" width="128" height="48" rx="8" fill="url(#capGrad)"/>
+                                    <!-- Cap Grip Ribs -->
+                                    <g stroke="rgba(255,255,255,0.14)" stroke-width="2">
+                                        <line x1="78" y1="24" x2="78" y2="60"/>
+                                        <line x1="90" y1="24" x2="90" y2="60"/>
+                                        <line x1="102" y1="24" x2="102" y2="60"/>
+                                        <line x1="114" y1="24" x2="114" y2="60"/>
+                                        <line x1="126" y1="24" x2="126" y2="60"/>
+                                        <line x1="138" y1="24" x2="138" y2="60"/>
+                                        <line x1="150" y1="24" x2="150" y2="60"/>
+                                        <line x1="162" y1="24" x2="162" y2="60"/>
+                                        <line x1="174" y1="24" x2="174" y2="60"/>
+                                    </g>
+                                    <!-- Gold Neck Seal Ring -->
+                                    <rect x="68" y="61" width="124" height="5" fill="url(#goldGrad)"/>
+
+                                    <!-- Bottle Main Body -->
+                                    <path d="M78 86 C78 86, 38 102, 38 134 L38 318 C38 332, 48 340, 62 340 L198 340 C212 340, 222 332, 222 318 L222 134 C222 102, 182 86, 182 86 Z" fill="url(#bottleBody)"/>
+
+                                    <!-- Glossy Shoulder Highlight -->
+                                    <path d="M62 110 C54 118, 50 128, 50 140 L50 315" stroke="rgba(255,255,255,0.75)" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+                                    <!-- Premium Label Background -->
+                                    <rect x="42" y="138" width="176" height="172" rx="4" fill="#ffffff"/>
+                                    <!-- Top Gold Band -->
+                                    <rect x="42" y="138" width="176" height="6" fill="url(#goldGrad)"/>
+                                    <!-- Navy Main Label Block -->
+                                    <rect x="42" y="144" width="176" height="92" fill="url(#labelNavy)"/>
+                                    <!-- Bottom Gold Band -->
+                                    <rect x="42" y="236" width="176" height="4" fill="url(#goldGrad)"/>
+
+                                    <!-- Brand Micro Header on Label -->
+                                    <text x="130" y="160" text-anchor="middle" fill="#fbbf24" font-family="Inter, sans-serif" font-size="8" font-weight="700" letter-spacing="1.8">ADVANCED BIONUTRITIONALS</text>
+
+                                    <!-- Product Title on Label -->
+                                    <text x="130" y="185" text-anchor="middle" fill="#ffffff" font-family="Playfair Display, Georgia, serif" font-size="21" font-weight="800" letter-spacing="0.4">Advanced</text>
+                                    <text x="130" y="207" text-anchor="middle" fill="#ffffff" font-family="Playfair Display, Georgia, serif" font-size="21" font-weight="800" letter-spacing="0.4">Amino Formula</text>
+
+                                    <!-- Sub-label Pill -->
+                                    <rect x="64" y="216" width="132" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+                                    <text x="130" y="226" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="7.5" font-weight="600" letter-spacing="0.8">8 ESSENTIAL AMINO ACIDS</text>
+
+                                    <!-- Lower White Label Specs -->
+                                    <text x="130" y="256" text-anchor="middle" fill="#0f2a43" font-family="Inter, sans-serif" font-size="11.5" font-weight="800">99% NET UTILIZATION</text>
+                                    <text x="130" y="271" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="8.5" font-weight="600">Supports Lean Muscle &amp; Strength</text>
+
+                                    <!-- Divider line -->
+                                    <line x1="68" y1="281" x2="192" y2="281" stroke="#e2e8f0" stroke-width="1"/>
+
+                                    <!-- Bottom Badge Row on Label -->
+                                    <rect x="54" y="288" width="72" height="16" rx="4" fill="#f1f5f9"/>
+                                    <text x="90" y="299" text-anchor="middle" fill="#0f2a43" font-family="Inter, sans-serif" font-size="7.5" font-weight="700">150 TABLETS</text>
+
+                                    <rect x="134" y="288" width="72" height="16" rx="4" fill="#fef3c7"/>
+                                    <text x="170" y="299" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="7.5" font-weight="700">NON-GMO</text>
+
+                                    <!-- Side Shading Overlay for 3D Cylindrical Depth -->
+                                    <path d="M42 138 L66 138 L66 310 L42 310 Z" fill="rgba(0,0,0,0.08)"/>
+                                    <path d="M196 138 L218 138 L218 310 L196 310 Z" fill="rgba(0,0,0,0.12)"/>
+                                </svg>
+                            </div>
+
+                            <!-- Card Footer Info -->
+                            <div class="relative z-10 text-center mt-2 pt-4 border-t border-white/10">
+                                <p class="text-white font-semibold text-sm">Official Manufacturer Guarantee</p>
+                                <p class="text-white/70 text-xs mt-0.5">Direct from USA &bull; Free Shipping Options Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Quality Credentials Bar -->
+        <section class="bg-white border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-center">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2.5 text-[#0f2a43]">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-[#d97706] shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"/></svg>
+                        </div>
+                        <div class="sm:text-left">
+                            <div class="font-bold text-xs sm:text-sm">USA-Made</div>
+                            <div class="text-[11px] text-slate-500">Quality Tested</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2.5 text-[#0f2a43]">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-[#d97706] shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <div class="sm:text-left">
+                            <div class="font-bold text-xs sm:text-sm">Doctor Formulated</div>
+                            <div class="text-[11px] text-slate-500">Science-Backed Ratio</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2.5 text-[#0f2a43]">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-[#d97706] shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        </div>
+                        <div class="sm:text-left">
+                            <div class="font-bold text-xs sm:text-sm">Non-GMO &amp; Clean</div>
+                            <div class="text-[11px] text-slate-500">No Sugar or Fillers</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2.5 text-[#0f2a43]">
+                        <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-[#d97706] shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div class="sm:text-left">
+                            <div class="font-bold text-xs sm:text-sm">90-Day Guarantee</div>
+                            <div class="text-[11px] text-slate-500">Risk-Free Trial</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Editorial Article Section -->
+        <section id="science" class="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+            <article class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-10 space-y-7 text-base sm:text-[1.08rem] leading-relaxed text-slate-700">
+                
+                <!-- Lifestyle Visual Banner with Fallback Gradient -->
+                <figure class="overflow-hidden rounded-xl border border-slate-200 shadow-sm bg-gradient-to-br from-[#0f2a43] to-[#1b4368]">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80"
+                         alt="Active healthy adults staying strong after 40"
+                         class="w-full h-56 sm:h-72 object-cover"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="hidden w-full h-56 sm:h-72 flex-col items-center justify-center text-white p-6 text-center bg-gradient-to-br from-[#0f2a43] to-[#1b4368]">
+                        <span class="text-amber-400 text-xs font-bold uppercase tracking-widest mb-2">Healthy Aging Report</span>
+                        <p class="font-serif text-xl sm:text-2xl font-bold max-w-md">Stay Strong, Active &amp; Independent at Any Age</p>
+                    </div>
+                    <figcaption class="bg-slate-50 px-4 py-2.5 text-xs text-slate-500 border-t border-slate-200">
+                        Adults over 40 naturally lose muscle mass each decade unless their body receives usable essential amino acids.
+                    </figcaption>
+                </figure>
+
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0f2a43] leading-snug">
+                    The Hidden Bottleneck With Standard Protein
+                </h2>
+
+                <p>
+                    If you feel like your strength, stamina, and muscle tone aren't what they used to be—even though you still eat well and stay active—you aren't imagining it.
+                </p>
+
+                <p>
+                    Starting around age 30 to 40, the human body naturally begins to lose muscle mass each decade. For years, the standard advice was simple: <em class="italic text-[#0f2a43]">“Just eat more chicken, eggs, or drink another protein shake.”</em>
+                </p>
+
+                <p>
+                    Here is what many people don't realize: as we age, our bodies become less efficient at breaking down dietary protein into the exact building blocks our muscles actually need. A large portion of standard protein is simply burned off as calories or wasted.
+                </p>
+
+                <!-- Visual Protein Utilization Comparison Chart -->
+                <div class="bg-[#f8fafc] border border-slate-200 rounded-xl p-6 sm:p-7 my-8">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-[#0f2a43]">Protein Utilization Comparison</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">Percentage of amino acids actually used by the body to build &amp; repair lean muscle</p>
+                        </div>
+                        <span class="inline-block bg-amber-100 text-[#b45309] text-[10px] font-bold px-2.5 py-1 rounded uppercase tracking-wider self-start">Key Difference</span>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Bar 1 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-bold text-[#0f2a43] mb-1.5">
+                                <span>Essential Amino Formula</span>
+                                <span class="text-[#d97706]">99% Utilized</span>
+                            </div>
+                            <div class="w-full h-4 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-[#d97706] to-[#f59e0b] rounded-full bar-animate" style="--target-width: 99%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Bar 2 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-medium text-slate-700 mb-1.5">
+                                <span>Whole Eggs</span>
+                                <span>48% Utilized</span>
+                            </div>
+                            <div class="w-full h-4 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-[#1b4368] rounded-full bar-animate" style="--target-width: 48%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Bar 3 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-medium text-slate-700 mb-1.5">
+                                <span>Meat, Poultry &amp; Fish</span>
+                                <span>32% Utilized</span>
+                            </div>
+                            <div class="w-full h-4 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-slate-400 rounded-full bar-animate" style="--target-width: 32%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Bar 4 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-medium text-slate-700 mb-1.5">
+                                <span>Typical Whey Protein Shakes</span>
+                                <span>16% Utilized</span>
+                            </div>
+                            <div class="w-full h-4 bg-slate-200 rounded-full overflow-hidden">
+                                <div class="h-full bg-slate-300 rounded-full bar-animate" style="--target-width: 16%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-Column Benefits Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2">
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-[#d97706]/50 transition-colors">
+                        <div class="w-11 h-11 rounded-lg bg-[#0f2a43] text-[#f59e0b] flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h4 class="font-bold text-[#0f2a43] text-base mb-1.5">Lean Muscle Support</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Delivers all 8 essential amino acids in a precise ratio so your body puts them straight to work.</p>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-[#d97706]/50 transition-colors">
+                        <div class="w-11 h-11 rounded-lg bg-[#0f2a43] text-[#f59e0b] flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <h4 class="font-bold text-[#0f2a43] text-base mb-1.5">Fast Absorption</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Absorbs in minutes with no heavy digestion required—ideal for adults over 40 seeking daily vitality.</p>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-[#d97706]/50 transition-colors">
+                        <div class="w-11 h-11 rounded-lg bg-[#0f2a43] text-[#f59e0b] flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <h4 class="font-bold text-[#0f2a43] text-base mb-1.5">Zero Bloat, Low Calorie</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Supports strength and recovery without the sugar, carbs, or stomach bloat of typical shakes.</p>
+                    </div>
+                </div>
+
+                <!-- Final Bottom High-Converting CTA Box with Mini Bottle -->
+                <div class="mt-10 bg-gradient-to-br from-[#0f2a43] via-[#163a5c] to-[#0a1c2e] rounded-2xl p-7 sm:p-10 text-white shadow-[0_18px_40px_rgba(15,42,67,0.22)]">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-4 flex justify-center">
+                            <!-- Mini Bottle Graphic -->
+                            <svg viewBox="0 0 260 360" class="w-36 sm:w-44 h-auto bottle-shadow" aria-hidden="true">
+                                <rect x="78" y="64" width="104" height="22" rx="4" fill="#dbe2ea"/>
+                                <rect x="66" y="18" width="128" height="48" rx="8" fill="#1b4368"/>
+                                <rect x="68" y="61" width="124" height="5" fill="#f59e0b"/>
+                                <path d="M78 86 C78 86, 38 102, 38 134 L38 318 C38 332, 48 340, 62 340 L198 340 C212 340, 222 332, 222 318 L222 134 C222 102, 182 86, 182 86 Z" fill="#f8fafc"/>
+                                <rect x="42" y="138" width="176" height="6" fill="#f59e0b"/>
+                                <rect x="42" y="144" width="176" height="92" fill="#0f2a43"/>
+                                <rect x="42" y="236" width="176" height="4" fill="#f59e0b"/>
+                                <text x="130" y="185" text-anchor="middle" fill="#ffffff" font-family="Playfair Display, Georgia, serif" font-size="21" font-weight="800">Advanced</text>
+                                <text x="130" y="207" text-anchor="middle" fill="#ffffff" font-family="Playfair Display, Georgia, serif" font-size="21" font-weight="800">Amino Formula</text>
+                                <text x="130" y="260" text-anchor="middle" fill="#0f2a43" font-family="Inter, sans-serif" font-size="11" font-weight="800">99% UTILIZATION</text>
+                                <text x="130" y="294" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="9" font-weight="700">150 TABLETS &bull; NON-GMO</text>
+                            </svg>
+                        </div>
+
+                        <div class="md:col-span-8 text-center md:text-left space-y-4">
+                            <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-400/30 text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                                Official Presentation Available
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold leading-tight">
+                                Ready to Support Your Strength &amp; Energy Naturally?
+                            </h3>
+                            <p class="text-white/80 text-sm sm:text-base leading-relaxed">
+                                Watch the official presentation on the next page to see the full ingredient breakdown, research details, and current discounted availability.
+                            </p>
+                            <div class="pt-2">
+                                <a href="#YOUR_AFFILIATE_LINK"
+                                   onclick="handleAffiliateClick(event)"
+                                   class="btn-shine inline-flex items-center justify-center w-full sm:w-auto bg-[#d97706] hover:bg-[#b45309] text-white font-extrabold text-base sm:text-lg px-8 py-4 rounded-xl shadow-[0_12px_28px_rgba(217,119,6,0.45)] transition-all duration-200 hover:-translate-y-0.5 uppercase tracking-wide">
+                                    Watch the Official Presentation &raquo;
+                                </a>
+                            </div>
+                            <p class="text-xs text-white/60">
+                                Redirects to the official Advanced Bionutritionals website &bull; Backed by a 90-Day Guarantee
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Compliant US Footer -->
+    <footer class="bg-[#091b2c] text-slate-400 text-xs py-12 px-4 sm:px-6 border-t border-white/10">
+        <div class="max-w-4xl mx-auto text-center space-y-4">
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-slate-300 font-medium">
+                <a href="#YOUR_AFFILIATE_LINK" onclick="handleFooterLink(event, 'Privacy Policy')" class="hover:text-white transition-colors">Privacy Policy</a>
+                <span class="text-slate-600">|</span>
+                <a href="#YOUR_AFFILIATE_LINK" onclick="handleFooterLink(event, 'Terms of Service')" class="hover:text-white transition-colors">Terms of Service</a>
+                <span class="text-slate-600">|</span>
+                <a href="#YOUR_AFFILIATE_LINK" onclick="handleFooterLink(event, 'Contact Us')" class="hover:text-white transition-colors">Contact Us</a>
+            </div>
+            <p class="leading-relaxed max-w-3xl mx-auto">
+                <strong class="text-slate-200">Advertising Disclosure:</strong> This page is an independent informational review and advertorial. If you purchase a product through links on this page, we may earn an affiliate commission at no extra cost to you.
+            </p>
+            <p class="leading-relaxed max-w-3xl mx-auto">
+                <strong class="text-slate-200">Health Disclaimer:</strong> The statements on this website have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Results may vary. Consult your physician before starting any new supplement.
+            </p>
+            <p class="pt-2 text-slate-500">
+                &copy; 2026 Health Insights Editorial. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Preview Notification Toast -->
+    <div id="preview-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-[#0f2a43] text-white px-5 py-3.5 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-sm transition-all duration-300 opacity-0 pointer-events-none translate-y-4 max-w-[90vw]">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#d97706] shrink-0"></span>
+        <span id="toast-message">Link clicked! Replace #YOUR_AFFILIATE_LINK with your Digistore24 URL.</span>
+    </div>
+
+    <script>
+        let toastTimer = null;
+
+        function showToast(message) {
+            const toast = document.getElementById('preview-toast');
+            const msgEl = document.getElementById('toast-message');
+            if (!toast || !msgEl) return;
+
+            msgEl.textContent = message;
+            toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+            }, 3500);
+        }
+
+        function handleAffiliateClick(event) {
+            event.preventDefault();
+            showToast('CTA clicked! Replace #YOUR_AFFILIATE_LINK with your actual affiliate link.');
+        }
+
+        function handleFooterLink(event, label) {
+            event.preventDefault();
+            showToast(`Preview: "${label}" clicked. Add your legal page URL here.`);
+        }
+    </script>
+</body>
+</html>
